@@ -1,0 +1,27 @@
+{
+  "todolists": [
+    {
+      "id": 1,
+      "title": "Groceries",
+      "items": [
+        {"name": "Eggs", "isChecked": false},
+        {"name": "Milk", "isChecked": false},
+        {"name": "Bread", "isChecked": false},
+        {"name": "Butter", "isChecked": true},
+        {"name": "Orange Juice", "isChecked": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "School Supplies",
+      "items": [
+        {"name": "Pencils", "isChecked": false},
+        {"name": "Notebooks", "isChecked": false},
+        {"name": "Ruler", "isChecked": false},
+        {"name": "Erasers", "isChecked": false},
+        {"name": "Pencil Sharpener", "isChecked": true},
+        {"name": "Calculator", "isChecked": true}
+      ]
+    }
+  ]
+}
